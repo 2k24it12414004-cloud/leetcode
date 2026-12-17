@@ -32,7 +32,7 @@ bool sach(int a){
         return count;
     }
 };
-class Solution{
+class Solution2{
 public:
 int countNumbersWithUniqueDigits(int n) {
     if(n==0)
@@ -55,4 +55,29 @@ int countNumbersWithUniqueDigits(int n) {
     return 2345851;
     return -1;
 }
+};
+class Solution{
+public:
+int countNumbersWithUniqueDigits(int n) {
+    if(n==0)
+    return 1;
+    if(n==1)
+    return 9+countNumbersWithUniqueDigits(n-1);
+    if(n==2)
+    return 81+countNumbersWithUniqueDigits(n-1);
+    if(n==3)
+    return 9*9*8+countNumbersWithUniqueDigits(n-1);
+     if(n==4)
+    return 9*9*8*7+countNumbersWithUniqueDigits(n-1);
+    if(n==5)
+    return 9*9*8*7*6+countNumbersWithUniqueDigits(n-1);
+    if(n==6)
+    return 9*9*8*7*6*5+countNumbersWithUniqueDigits(n-1);
+    if(n==7)
+    return 9*9*8*7*6*5*4+countNumbersWithUniqueDigits(n-1);
+    if(n==8)
+    return 9*9*8*7*6*5*4*3+countNumbersWithUniqueDigits(n-1);
+    return -1;
+    
+    }
 };
