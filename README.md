@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1991-find-the-middle-index-in-array) |
 | [2256-minimum-average-difference](https://github.com/2k24it12414004-cloud/leetcode/tree/master/2256-minimum-average-difference) |
 | [2301-match-substring-after-replacement](https://github.com/2k24it12414004-cloud/leetcode/tree/master/2301-match-substring-after-replacement) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0532-k-diff-pairs-in-an-array](https://github.com/2k24it12414004-cloud/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0633-sum-of-square-numbers](https://github.com/2k24it12414004-cloud/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/2k24it12414004-cloud/leetcode/tree/master/0658-find-k-closest-elements) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/2k24it12414004-cloud/leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/2k24it12414004-cloud/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/2k24it12414004-cloud/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2038-remove-colored-pieces-if-both-neighbors-are-the-same-color](https://github.com/2k24it12414004-cloud/leetcode/tree/master/2038-remove-colored-pieces-if-both-neighbors-are-the-same-color) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/2k24it12414004-cloud/leetcode/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/2k24it12414004-cloud/leetcode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
